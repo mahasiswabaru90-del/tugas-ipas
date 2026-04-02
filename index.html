@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bentang Alam Indonesia</title>
+
+<style>
+body{
+font-family:Arial, sans-serif;
+margin:0;
+background:linear-gradient(#a8edea,#fed6e3);
+}
+
+.container{
+max-width:800px;
+margin:auto;
+background:white;
+padding:20px;
+border-radius:15px;
+margin-top:20px;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+h1,h2{
+text-align:center;
+color:#2c3e50;
+}
+
+.card{
+background:#f9f9f9;
+padding:15px;
+margin:15px 0;
+border-radius:10px;
+}
+
+button{
+background:#3498db;
+color:white;
+border:none;
+padding:10px 15px;
+border-radius:10px;
+cursor:pointer;
+margin-top:10px;
+}
+
+button:hover{
+background:#2980b9;
+}
+
+.hidden{
+display:none;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🌏 Bab 8: Bentang Alam Indonesia</h1>
+
+<div class="card">
+<p>
+Pernahkah kalian terpikirkan betapa luasnya negara kita dari Sabang sampai Merauke? 
+Setiap wilayah memiliki kebiasaan yang khas dan menjadi keunikan tersendiri bagi masyarakat Indonesia.
+</p>
+
+<p>
+Apakah kondisi alam memiliki pengaruh terhadap kebiasaan masyarakatnya?
+Mari kita cari tahu bersama! 🚀
+</p>
+</div>
+
+<h2>🎯 Tujuan Pembelajaran</h2>
+
+<div class="card">
+<ul>
+<li>Mengidentifikasi ragam bentang alam di daerah kalian</li>
+<li>Mengenal karakter tempat dengan bentang alam yang berbeda</li>
+<li>Mendeskripsikan bentuk adaptasi manusia terhadap lingkungan</li>
+</ul>
+</div>
+
+<h2>🏞️ Apa itu Bentang Alam?</h2>
+
+<div class="card">
+<p>
+Bentang alam adalah bentuk permukaan bumi yang ada di suatu daerah.
+Contohnya seperti gunung, pantai, dataran tinggi, dan dataran rendah.
+</p>
+</div>
+
+<h2>🌄 Jenis Bentang Alam</h2>
+
+<div class="card">
+<p><b>1. Gunung</b> ⛰️<br>
+Daerah tinggi dan biasanya dingin.</p>
+
+<p><b>2. Pantai</b> 🌊<br>
+Daerah dekat laut, banyak nelayan.</p>
+
+<p><b>3. Dataran Rendah</b> 🏙️<br>
+Cocok untuk pertanian dan kota.</p>
+
+<p><b>4. Dataran Tinggi</b> 🌿<br>
+Udara sejuk, cocok untuk perkebunan.</p>
+</div>
+
+<h2>👨‍🌾 Adaptasi Manusia</h2>
+
+<div class="card">
+<p>
+Manusia menyesuaikan diri dengan lingkungan tempat tinggalnya.
+</p>
+
+<ul>
+<li>Di pantai → menjadi nelayan</li>
+<li>Di pegunungan → bertani sayur</li>
+<li>Di kota → bekerja di kantor</li>
+</ul>
+</div>
+
+<h2>🧠 Kuis Singkat</h2>
+
+<div class="card">
+<p>Daerah yang dekat dengan laut disebut?</p>
+
+<button onclick="jawab('salah')">Gunung</button>
+<button onclick="jawab('benar')">Pantai</button>
+<button onclick="jawab('salah')">Dataran Tinggi</button>
+
+<p id="hasil"></p>
+</div>
+
+</div>
+
+<script>
+function jawab(j){
+let hasil = document.getElementById("hasil");
+
+if(j === "benar"){
+hasil.innerHTML = "✅ Jawaban benar! Hebat!";
+hasil.style.color = "green";
+}else{
+hasil.innerHTML = "❌ Jawaban salah, coba lagi!";
+hasil.style.color = "red";
+}
+}
+</script>
+
+</body>
+</html>
